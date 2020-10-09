@@ -19,7 +19,7 @@ source .venv/Scripts/activate
 ```bash
 pip install -r requirements.txt 
 ```
-8. VSCode setting을 해줘야 합니다. .vscode/settings.json에 들어가 설정을 해줍니다.
+8. VSCode setting을 해줘야 합니다. .vscode/settings.json에 들어가 아래와 같은지 확인 후 다르면 수정해주세요.
 ```json
 {
     "python.pythonPath": ".venv\\Scripts\\python.exe",
