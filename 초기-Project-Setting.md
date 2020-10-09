@@ -4,7 +4,7 @@
 > ![1](https://user-images.githubusercontent.com/43315929/95626028-7c41a500-0ab4-11eb-8e68-01df8eaa2f15.png)
 4. requirements.txt 를 확인해 보면 프로젝트에 필요한 모듈 리스트를 볼 수 있고, 이를 통해 관리가 가능합니다. 
 > ![image](https://user-images.githubusercontent.com/43315929/95626268-f07c4880-0ab4-11eb-8262-229db8dc88c7.png)
-5. 독립된 가상환경을 만들어 줍니다. 가상환경의 이름은 .venv 로 합니다.
+5. 독립된 가상환경을 만들어 줍니다. 가상환경의 이름은 .venv 로 합니다. (만일 다른 이름을 하고 싶으면 .gitignore에 추가해주세요)
 ```bash
 python -m venv .venv
 ```
